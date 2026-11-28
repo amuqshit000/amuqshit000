@@ -11,4 +11,8 @@ I design human-centred digital experiences with an architectural mindset. Origin
 
 🌐 **Portfolio:** [amuqshit.com](https://amuqshit.com) · 💼 [LinkedIn](https://www.linkedin.com/in/amuqshit/) · ✍️ [Writing](https://amuqshit.com/writing)
 
+## 🛠️ What I work with
+**Design:** Figma, Canva, Draw.io · **Learning:** system design and solution architecture## 🛠️ What I work with
+**Design:** Figma, Canva, Draw.io · **Learning:** system design and solution architecture
+
 *Most of my design work lives in Figma and on my portfolio. The code here is learning and experiments.*
