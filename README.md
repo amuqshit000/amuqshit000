@@ -1,6 +1,6 @@
 # Hi, I'm Md Asif Al Muqshit 👋
 
-**UX/CX Designer · Co-Founder & UX Designer at Catchy Campus · Sydney, Australia**
+**UX/CX Designer · Co-Founder, Catchy Campus · Founder, Tangooar.com · Master of Information Systems student · Working towards solution & systems architecture**
 
 I design human-centred digital experiences with an architectural mindset. Originally from Bangladesh, I'm now in Sydney studying a Master of Information Systems at King's Own Institute, and learning system design and solution architecture along the way.
 
